@@ -1,0 +1,10 @@
+{
+  "name": "ai-pdf-assistant-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Locally served Markdown rendering dependencies for the PDF assistant UI",
+  "dependencies": {
+    "dompurify": "3.5.0",
+    "markdown-it": "14.1.0"
+  }
+}
